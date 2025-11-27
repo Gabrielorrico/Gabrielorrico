@@ -1,5 +1,5 @@
-<h1 align="center">Hi 👋, I'm Gabriel Orrico</h1>
-<h3 align="center">Student focus on learning Python | C | JavaScript | Git |</h3>
+<h1 >Hi 👋, I'm Gabriel Orrico</h1>
+<h3 >Student focus on learning Python | C | JavaScript | Git |</h3>
 
 - 🌱 I’m currently learning **Python | C | JavaScript**
 
